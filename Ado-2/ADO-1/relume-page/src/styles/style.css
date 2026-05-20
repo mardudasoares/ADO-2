@@ -1,0 +1,225 @@
+body{
+    width: 100%;
+    
+    display: flex;
+    flex-direction: column;
+    
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 64px;
+}
+
+header> img{
+    width: 80px;
+    height: 40px;
+}
+
+a{
+    color: black;
+}
+
+.link-and-button{
+    display: flex;
+    
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.link-and-button > nav{
+    display: flex;
+    gap: 32px;
+    align-items: center;
+}
+
+.link-button {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+}
+
+.two-buttons{
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+}
+.two-buttons > button{
+    width: 88px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+}
+
+.black-button > button{
+    width: 88px;
+    height: 40px;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    background-color: black;
+}
+
+main{
+    display: flex;
+    flex-direction: column;
+    padding: 80px 112px;
+   
+}
+
+.itens{
+    display: flex;
+    flex-direction: column;
+    height: 326px;
+    width: 768px;
+    margin-bottom: 80px;
+    
+}
+
+.texts{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-bottom: 32px;
+}
+
+.texts > h1{
+    font-size: 56px;
+    font-weight: 700;
+}
+ .texts > p{
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.sign-up{
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  
+}
+
+input{
+    border: 1px solid black;
+    width: 396px;
+    height: 48px;
+    padding: 12px 12px;
+}
+
+.email{
+    display: flex;
+    gap: 16px;
+    
+}
+
+.email > button{
+   width: 101px;
+   height: 48px;
+   background-color: black;
+   color: white;
+}
+
+.sign-up > p{
+font-size: 12px;
+}
+
+span{
+font-size: 12px;
+text-decoration: underline;
+}
+
+footer{
+    display: flex;
+    flex-direction: column;
+    padding: 80px 64px;
+}
+
+.logo-link{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+
+.five-links > nav{
+display: flex;
+justify-content: space-around;
+gap: 32px;
+margin-left: 29.5px;
+margin-right: 29.5px;
+font-weight: 600;
+
+}
+
+hr{
+border: 1px solid black;
+margin-top: 80px;
+margin-bottom: 32px;
+}
+
+.relume{
+display: flex;
+font-size: 14px;
+justify-content: space-between;
+gap: 24px;
+}
+
+.privacy{
+display: flex;
+text-decoration: underline;
+justify-content: space-between;
+gap: 24px;
+}
+
+@media (max-width: 375px){
+main{
+    flex-direction: column;
+    padding: 64px 20px;
+}
+
+.itens{
+    flex-direction: column;
+    gap: 24px;
+    height: 476px;
+    width: 335px;
+}
+.texts{
+    flex-direction: column;
+    gap: 20px;
+    margin-bottom: auto;
+}
+
+.texts > h1{
+    font-size: 40px;
+    font-weight: 700;
+}
+
+.texts > p{
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.email{
+    flex-direction: column;
+}
+
+.email > input{
+    height: 48px;
+    width: 335px;
+}
+
+.email > button{
+    height: 48px;
+    width: 335px;
+}
+
+footer{
+    flex-direction: column;
+}
+
+}
+
+
+
